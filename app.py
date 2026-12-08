@@ -19,6 +19,16 @@ def topic(topic_name):
 
     return "Topic: " + topic_name
 
+@app.route("/help")
+def help():
+
+    return "Help page"
+
+@app.route("/language/<language_name>")
+def language(language_name):
+
+    return "Language: " + language_name
+
 
              # Returned value becomes the response
 
